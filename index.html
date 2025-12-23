@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Resume Builder</title>
+
+  <link rel="stylesheet" href="style.css"/>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+</head>
+<body>
+
+<div class="app-container">
+
+  <aside class="controls-panel">
+    <h2>CONTROLS</h2>
+    <button id="add-experience">+ Add Experience</button>
+    <button id="add-education">+ Add Education</button>
+    <button id="add-skill">+ Add Skill</button>
+    <hr>
+    <button id="download-btn" class="download">Download PDF</button>
+  </aside>
+
+  <main class="resume-container">
+    <div id="resume">
+
+      <header class="resume-header">
+        <div>
+          <h1 contenteditable="true">Your Name</h1>
+          <h2 contenteditable="true">Your Job Title</h2>
+        </div>
+        <div class="contact">
+          <p><i class="fa-solid fa-envelope"></i> <span contenteditable="true">your@email.com</span></p>
+          <p><i class="fa-solid fa-phone"></i> <span contenteditable="true">+91 XXXXX XXXXX</span></p>
+          <p><i class="fa-solid fa-location-dot"></i> <span contenteditable="true">City, Country</span></p>
+        </div>
+      </header>
+
+      <section>
+        <h3>PROFESSIONAL SUMMARY</h3>
+        <p contenteditable="true">
+          Write a short professional summary highlighting your skills, experience,
+          and career goals in a clear and concise manner.
+        </p>
+      </section>
+
+      <section id="experience-section">
+        <h3>WORK EXPERIENCE</h3>
+
+        <div class="card">
+          <h4 contenteditable="true">Job Title</h4>
+          <p class="meta" contenteditable="true">Company Name | Year</p>
+          <ul contenteditable="true">
+            <li>Key responsibility or achievement</li>
+            <li>Another responsibility or achievement</li>
+            <li>One more relevant work detail</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="education-section">
+        <h3>EDUCATION</h3>
+
+        <div class="card">
+          <h4 contenteditable="true">Degree Name</h4>
+          <p class="meta" contenteditable="true">College / University | Year</p>
+          <ul contenteditable="true">
+            <li>Academic achievement or specialization</li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h3>SKILLS</h3>
+        <div id="skills-container" class="skills">
+          <span contenteditable="true">Skill One</span>
+          <span contenteditable="true">Skill Two</span>
+          <span contenteditable="true">Skill Three</span>
+          <span contenteditable="true">Skill Four</span>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
